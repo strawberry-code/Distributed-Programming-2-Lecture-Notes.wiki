@@ -4,6 +4,7 @@ Ecco come abilitare il trascinamento delle immagini con il relative path su Typo
 
    ![](https://s26.postimg.org/n1fcj1ch5/Schermata_2016_10_13_alle_14_34_49.png)
 2. Assicurarsi che sia attiva l'opzione indicata (User relative paths if possible)
+
    ![](https://s26.postimg.org/97w1r3q7d/Schermata_2016_10_13_alle_14_35_00.png)
 3. Spostare le immagini nella cartella appropriata, come nell'esempio qui sotto 
 
