@@ -1,4 +1,4 @@
-#Abilitare il trascinamento delle immagini con il relative path su Typora
+Ecco come abilitare il trascinamento delle immagini con il relative path su Typora:
 
 1. Aprire il pannello impostazioni di Typora
 
